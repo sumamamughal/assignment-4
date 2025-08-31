@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration Form</title>
+</head>
+<body>
+
+  <h2>Registration Form</h2>
+
+  <form action="/submit" method="post">
+
+    <input type="text" name="firstname" id="firstname" placeholder="Enter your first name"><br><br>
+
+    <input type="text" name="lastname" id="lastname" placeholder="Enter your last name"><br><br>
+
+    <input type="email" name="email" id="email" placeholder="Enter your email"><br><br>
+
+    <input type="password" name="password" id="password" placeholder="Enter your password"><br><br>
+
+    <input type="number" name="age" id="age" placeholder="Enter your age"><br><br>
+
+    Gender: 
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female
+    <input type="radio" name="gender" value="other"> Other<br><br>
+
+    <select id="country" name="country">
+      <option value="">Select Country</option>
+      <option value="pakistan">Pakistan</option>
+      <option value="india">India</option>
+      <option value="usa">USA</option>
+      <option value="uk">UK</option>
+    </select><br><br>
+
+    <input type="checkbox" name="terms" required> I agree to the terms & conditions<br><br>
+
+    <input type="submit" value="Register">
+
+  </form>
+
+</body>
+</html>
